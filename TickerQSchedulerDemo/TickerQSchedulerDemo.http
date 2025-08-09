@@ -1,0 +1,6 @@
+@TickerQSchedulerDemo_HostAddress = http://localhost:5298
+
+GET {{TickerQSchedulerDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
